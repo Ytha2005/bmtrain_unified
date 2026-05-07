@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+.eggs/
+build/
+dist/
+*.egg-info/
+.jit_fingerprint
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+FIX_SUMMARY.md
